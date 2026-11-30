@@ -1147,3 +1147,150 @@ https://huggingface.co/docs/transformers/
 - Topic modeling evaluation outputs.
 - Summarization evaluation outputs.
 - Conversational evaluation outputs.
+
+
+## 31. Final Consolidated Evaluation Results
+
+The following results were obtained directly from the completed NewsBot 2.0 testing and evaluation framework.
+
+### 31.1 Consolidated Performance Metrics
+
+| Evaluation Area | Metric | Actual Result |
+|---|---|---:|
+| Classification | Accuracy | 95.83% |
+| Classification | Macro F1-score | 95.43% |
+| Classification | Expected Calibration Error | 0.153419 |
+| Topic Modeling | NPMI Coherence | 0.131883 |
+| Topic Modeling | Topic Diversity | 74.00% |
+| Topic Modeling | Topic Stability | 65.43% |
+| Summarization | Compression Ratio | 12.08% |
+| Summarization | Average Length Reduction | 87.92% |
+| Summarization | Lexical Coverage | 18.31% |
+| User Experience | Intent Accuracy | 100% |
+| User Experience | Task Completion | 100% |
+| User Experience | Average Response Time | 0.018279 seconds |
+| Functional Testing | Test Pass Rate | 100% |
+
+### 31.2 Detailed Topic Modeling Results
+
+The LDA model identified five statistical topics across 1,440 reference articles.
+
+| Topic ID | Inferred Theme | NPMI Coherence | Dominant Articles |
+|---|---|---:|---:|
+| 0 | Business | 0.118654 | 228 |
+| 1 | Technology | 0.192489 | 204 |
+| 2 | Sport | 0.116574 | 321 |
+| 3 | Politics | 0.143084 | 421 |
+| 4 | Entertainment | 0.088614 | 266 |
+| Total | Five topics | — | 1,440 |
+
+The topic labels were inferred from the most important words associated with each topic.
+
+The average NPMI coherence score was 0.131883, indicating modest positive statistical relationships among important topic words.
+
+Topic diversity reached 74%, indicating that 37 of the 50 selected top-word positions contained unique words.
+
+Topic stability reached approximately 65.43%, indicating partial consistency between independently initialized topic models.
+
+Technology achieved the highest topic coherence, while entertainment achieved the lowest.
+
+Additional preprocessing, domain-specific stop-word removal, and topic model optimization could improve coherence and stability.
+
+### 31.3 Summarization Evaluation Results
+
+The summarization evaluation produced the following consolidated results:
+
+| Metric | Actual Result |
+|---|---:|
+| Average summary-to-source word ratio | 0.120760 |
+| Average summary length | 12.08% of original text |
+| Average text length reduction | 87.92% |
+| Average lexical coverage | 0.183115 |
+
+The generated summaries retained approximately 12.08% of the original article length on average.
+
+This corresponds to an average text length reduction of approximately 87.92%, demonstrating the system's ability to generate concise representations of news content.
+
+The lexical coverage score of approximately 18.31% reflects the proportion of source vocabulary retained under the implemented lexical coverage metric.
+
+Because abstractive summarization may paraphrase original information, lexical coverage should not be interpreted as a direct measurement of semantic completeness or factual accuracy.
+
+Human evaluation and reference-based summarization metrics remain necessary for more comprehensive quality assessment.
+
+### 31.4 Conversational User Experience Results
+
+| Metric | Actual Result |
+|---|---:|
+| Controlled evaluation queries | 10 |
+| Correctly recognized intents | 10 |
+| Intent classification accuracy | 100% |
+| Successfully completed tasks | 10 |
+| Task completion rate | 100% |
+| Average response time | 0.018279 seconds |
+| Average response time in milliseconds | 18.279 ms |
+
+The conversational interface successfully identified all expected intents and completed all ten controlled evaluation tasks.
+
+The evaluated scenarios included article retrieval, sentiment analysis requests, and category comparisons.
+
+The average response time of approximately 18.28 milliseconds demonstrates efficient processing within the evaluated notebook environment.
+
+These results establish strong performance within the controlled query scenarios but do not guarantee equivalent performance for unrestricted natural language requests.
+
+Formal human user satisfaction has not been measured.
+
+### 31.5 Detailed Performance Benchmarks
+
+| Benchmark | Description | Execution Time (Seconds) | Status |
+|---|---|---:|---|
+| Query response | Retrieve five business articles | 0.030800 | Successful |
+| Query response | Retrieve five technology articles | 0.031900 | Successful |
+| Query response | Retrieve five sport articles | 0.032000 | Successful |
+| Query response | Retrieve five entertainment articles | 0.033100 | Successful |
+| Query response | Retrieve five politics articles | 0.030300 | Successful |
+| Cached analysis | Repeated article request | 0.000016 | Successful |
+| Concurrent classification | Four read-only requests | 0.000800 | Successful |
+| Full dataset report | Reporting across 1,440 articles | 0.069500 | Successful |
+
+All eight recorded performance benchmark entries completed successfully.
+
+The average execution time across the five article retrieval benchmarks was 0.031620 seconds, equivalent to 31.62 milliseconds.
+
+The cached article request completed in approximately 0.000016 seconds, demonstrating efficient retrieval of previously generated results.
+
+The concurrent classification benchmark completed four read-only requests in approximately 0.000800 seconds.
+
+The full dataset reporting operation completed in approximately 0.069500 seconds.
+
+These measurements were obtained under controlled notebook conditions and may vary depending on hardware, software configuration, cache state, and workload characteristics.
+
+The cached analysis benchmark does not represent the time required to perform a new comprehensive article analysis.
+
+The full dataset reporting benchmark does not represent complete neural analysis of all 1,440 articles.
+
+### 31.6 Final Evaluation Interpretation
+
+The consolidated results demonstrate several important technical achievements:
+
+- Strong classification accuracy across five supported news categories.
+- Successful completion of all 44 functional tests.
+- Successful integration of nine NLP components.
+- Discovery of five recognizable statistical topics.
+- Significant reduction in article length through summarization.
+- Correct intent recognition across all ten controlled queries.
+- Successful completion of all controlled conversational tasks.
+- Efficient query processing within the evaluated environment.
+- Successful execution of all eight recorded performance benchmarks.
+
+The evaluation also identifies opportunities for improvement:
+
+- Improve classifier confidence calibration.
+- Increase topic coherence and stability.
+- Strengthen summarization quality through human evaluation.
+- Expand conversational evaluation with more diverse queries.
+- Establish formal multilingual quality benchmarks.
+- Conduct production-scale performance and reliability testing.
+
+Overall, the measured results demonstrate that NewsBot Intelligence System 2.0 successfully integrates advanced NLP capabilities into a functional academic news intelligence platform.
+
+The system provides a strong foundation for future research, optimization, and potential commercial development.

@@ -975,3 +975,43 @@ These tutorials demonstrate how NewsBot Intelligence System 2.0 combines advance
 Through practical exercises, users gain experience with classification, sentiment analysis, topic modeling, named entity recognition, summarization, semantic search, multilingual intelligence, conversational AI, system integration, and performance evaluation.
 
 The tutorials reinforce the learning objectives of ITAI 2373 and demonstrate how NLP techniques can support practical information discovery, research, and business intelligence applications.
+
+
+
+---
+
+## Executable Tutorial Notebooks
+
+The following companion notebooks provide practical,
+step-by-step learning exercises for the four core
+NewsBot 2.0 modules.
+
+| Tutorial | Notebook |
+|---|---|
+| Advanced Content Analysis | [Open Tutorial 01](../tutorials/Tutorial_01_Advanced_Content_Analysis.ipynb) |
+| Language Understanding and Generation | [Open Tutorial 02](../tutorials/Tutorial_02_Language_Understanding.ipynb) |
+| Multilingual Intelligence | [Open Tutorial 03](../tutorials/Tutorial_03_Multilingual_Intelligence.ipynb) |
+| Conversational Interface | [Open Tutorial 04](../tutorials/Tutorial_04_Conversational_Interface.ipynb) |
+
+### Prerequisites
+
+- Google Colab or Jupyter Notebook.
+- Required project dependencies.
+- BBC News Classification dataset.
+- Initialized NewsBot 2.0 system.
+
+### Execution Instructions
+
+Initialize the main NewsBot 2.0 project through Section 6.
+
+Execute the tutorial examples in the same Python runtime
+where the newsbot2 object is available.
+
+Each tutorial includes:
+
+- Learning objectives.
+- Step-by-step instructions.
+- Executable Python examples.
+- Practical exercises.
+- Expected behavior.
+- Reflection questions.
